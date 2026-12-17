@@ -16,7 +16,7 @@
   "dependencies": {
     "@fastify/cors": "^11.4.3",
     "@fastify/jwt": "^10.2.9",
-    "@fastify/multipart": "^10.1.9",
+    "@fastify/multipart": "^10.1.10",
     "@fastify/rate-limit": "^11.3.0",
     "@fastify/websocket": "^11.3.8",
     "@garage/shared": "*",
@@ -24,7 +24,7 @@
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
     "bcryptjs": "^3.0.3",
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.9",
     "heic-convert": "^2.1.0",
     "mqtt": "^5.17.0",
     "node-cron": "^4.6.0",
